@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.db
+
+# Backend generated files
+backend/scans/
+backend/scans.db
+
+# Node
+node_modules/
+
+# Environment
+.env
+.venv
